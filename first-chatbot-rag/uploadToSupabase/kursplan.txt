@@ -1,0 +1,36 @@
+﻿Utveckling av AI-drivna webbapplikationer - 20yhp
+
+
+Kursens huvudsakliga syfte och mål
+Syftet med kursen är att den studerande kommer att få en förståelse för hur stora språkmodeller (LLMs) kan användas som komponenter i moderna webbaserade applikationer. Med hjälp av bibliotek som till exempel Langchain.js och verktyg för AI-integration kommer den studerande få lära sig att bygga funktionella applikationer där AI används för att bearbeta, analysera och generera innehåll.
+Målet med kursen är att den studerande har kunskap och färdighet i att utveckla AI-drivna webbapplikationer med en större förståelse av hur en språkmodell fungerar och hur man effektivt interagerar med denna.
+Kursen huvudsakliga innehåll:
+* Använda prompt engineering för att styra AI-modeller
+* Bygga AI-flöden med hjälp av kedjade processer
+* Använda externa funktioner och datakällor genom verktyg
+* Integrera AI-funktionalitet i frontendmiljöer
+Kursmål:
+Efter fullföljd kurs ska den studerande ha kunskaper i:
+1. Hur stora språkmodeller fungerar och deras användning i AI-applikationer
+2. Förståelse för tokens och hur det påverkar svaret
+3. Hur AI-flöden fungerar med hjälp av kedjor och verktyg 
+4. Grundläggande tekniker för att skapa effektiva prompts (prompt engineering)
+5. Förståelse för hur retrieval-augmented generation (RAG) fungerar för att förstärka språkmodellers kunskapsområde genom externa datakällor.
+Efter fullföljd kurs ska den studerande ha färdigheter i att:
+4. Skapa effektiva prompts får att få de svar som man vill
+5. Strukturera AI-logik i flöden med flera steg
+6. Använda verktyg för att utöka AI-modellens funktionalitet
+7. Integrera AI-komponenter i frontendapplikationer med JavaScript
+8. Bygga AI-flöden som kombinerar språkmodeller med informationshämtning (retrieval) för att skapa RAG-baserade lösningar.
+Efter fullföljd kurs ska den studerande ha kompetens att:
+8. Självständigt utveckla en AI-baserad applikation från idé till fungerande prototyp
+
+Former för kunskapskontroll
+Kunskapskontrollen utgörs i form av ett individuellt projekt
+
+
+Principer för betygssättning
+Betyg sätts i form av Icke godkänt (IG), Godkänt (G) eller Väl godkänd (VG). 
+* Icke godkänt (IG) Den studerande har fullföljt kursen men inte nått alla mål för kursen.
+* Godkänt (G) Den studerande har uppnått alla mål för kursen.
+* Väl godkänt (VG) Den studerande har nått samtliga mål i kursen. Den studerande kan dessutom visa mycket god förmåga att självständigt och reflekterat tillämpa kursens moment genom att undersöka och tillämpa egna lösningar utöver kursmaterialet.
